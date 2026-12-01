@@ -1,7 +1,7 @@
 # Caputchin for Keycloak
 
 Official Keycloak extension that gates the login, reset-credentials and registration flows with
-[Caputchin](https://caputchin.com) human verification, and verifies the result server-side.
+[Caputchin](https://caputchin.com/?ref=kc-readme&utm_source=github&utm_medium=referral&utm_campaign=2026-12-always-on) human verification, and verifies the result server-side.
 
 - Renders the Caputchin checkbox, the invisible widget, or the game challenge on the same page as
   the credentials (no separate interstitial).
