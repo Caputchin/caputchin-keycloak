@@ -16,7 +16,7 @@ It restricts frames, plugins and embedding, not scripts or connections, so the w
 WebAssembly solver and its calls to the verify host all load. Game mode needs no `frame-src` entry:
 the game frame is an inline `srcdoc` document, not a URL that `frame-src` would match.
 
-Tested on Keycloak 26.4.7 and 26.8.1 with this extension's v0.2.0, the stock `caputchin` login theme and the
+Tested on Keycloak 26.4.7 and 26.8.2 with this extension's v0.3.1, the stock `caputchin` login theme and the
 default `loaderSrc`: a sign-in in each mode reached Server-verified, the realm Account Console
 rendered, and the browser reported no policy violation.
 
